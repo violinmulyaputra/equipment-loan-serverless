@@ -1,4 +1,4 @@
-# Tugas Mata Kuliah Komputasi Awan Week 12: Design and AWS Setup
+# Tugas Mata Kuliah Komputasi Awan Week 12 dan Week 14: Design and AWS Setup
 
 Nama: Violin Mulya Putra
 
